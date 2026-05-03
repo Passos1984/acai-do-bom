@@ -1,0 +1,149 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f8f8f8;
+    color: #333;
+    padding-bottom: 100px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #5c1682, #7b2cbf);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.logo-header {
+    width: 100px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+/* GRID DE PRODUTOS */
+.container-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+/* CARD */
+.card-produto {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-produto:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEM */
+.card-produto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* INFO */
+.info-produto {
+    padding: 12px;
+}
+
+.info-produto h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.info-produto p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.preco {
+    font-weight: bold;
+    color: #2e8b57;
+}
+
+/* BOTÃO */
+.btn-adicionar {
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    background: #5c1682;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-adicionar:hover {
+    background: #7b2cbf;
+}
+
+/* CARRINHO */
+.carrinho-flutuante {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2e8b57;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* MODAL */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.oculta {
+    display: none;
+}
+
+.modal-conteudo {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.btn-confirmar-modal {
+    width: 100%;
+    padding: 12px;
+    background: #5c1682;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+

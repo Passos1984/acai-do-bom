@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <img src="img/logo.png" alt="Logo Açaí do Bom" class="logo-header">
+    <link rel="stylesheet" href="style.css">
+    <title>Açaí do Bom</title>
+</head>
+
+<body>
+    <header>
+        <h1>Açaí do Bom</h1>
+        <p>O melhor açaí da região direto no seu WhatsApp</p>
+    </header>
+
+    <main class="container-produtos">
+
+        <div class="card-produto">
+            <img src="img/copo_de_açaí.jpg" alt="Copo de Açaí Completo">
+            <div class="info-produto">
+                <h2>Copo Tradicional 300ml</h2>
+                <p>Açaí puro com granola e leite condensado. Uma delícia para qualquer hora.</p>
+                <span class="preco">R$ 14,00</span>
+            </div>
+            <button class="btn-adicionar" onclick="adicionarAoCarrinho('Copo Tradicional 300ml', 14.00)">+
+                Adicionar</button>
+        </div>
+
+        <div class="card-produto">
+            <img src="img/tigela_açaí.jpg" alt="Tigela de Açaí Nutella e Frutas">
+            <div class="info-produto">
+                <h2>Tigela Premium 500ml</h2>
+                <p>Nossa famosa tigela com muita Nutella, morango fresco, banana e granola.</p>
+                <span class="preco">R$ 25,00</span>
+            </div>
+            <button class="btn-adicionar" onclick="adicionarAoCarrinho('Tigela Premium 500ml', 25.00)">+
+                Adicionar</button>
+            </div>
+
+        <div class="card-produto">
+            <img src="img/vitamina_Smoothie.jpg" alt="Vitamina Smoothie de Açaí">
+            <div class="info-produto">
+                <h2>Vitamina Açaí Power 400ml</h2>
+                <p>Açaí batido com amendoim e whey protein. Uma bebida super energética.</p>
+                <span class="preco">R$ 18,50</span>
+            </div>
+            <button class="btn-adicionar" onclick="adicionarAoCarrinho('Vitamina Açaí Power', 18.50)">+
+                Adicionar</button>
+        </div>
+
+    </main>
+
+    <div id="modal-complementos" class="modal oculta">
+        <div class="modal-conteudo">
+            <span class="fechar-modal" onclick="fecharModal()">X</span>
+            <h2 id="modal-titulo">Montando seu Açaí</h2>
+            <p id="modal-preco-base" style="color: #2e8b57; font-weight: bold;">R$ 0,00</p>
+
+            <div class="secao-adicionais">
+                <h3>Grátis (Escolha seus complementos)</h3>
+                <label><input type="checkbox" class="add-gratis" value="Leite Condensado"> Leite Condensado</label><br>
+                <label><input type="checkbox" class="add-gratis" value="Granola"> Granola</label><br>
+                <label><input type="checkbox" class="add-gratis" value="Morango"> Morango</label><br>
+                <label><input type="checkbox" class="add-gratis" value="Banana"> Banana</label>
+            </div>
+
+            <div class="secao-adicionais">
+                <h3>Turbine seu Açaí (Pagos)</h3>
+                <label><input type="checkbox" class="add-pago" value="Nutella" data-preco="4.00"> Nutella (+ R$
+                    4,00)</label><br>
+                <label><input type="checkbox" class="add-pago" value="Leite Ninho" data-preco="2.50"> Leite em Pó (+ R$
+                    2,50)</label><br>
+                <label><input type="checkbox" class="add-pago" value="Paçoca" data-preco="1.50"> Paçoca (+ R$
+                    1,50)</label>
+            </div>
+
+            <button class="btn-confirmar-modal">Confirmar Adicionais</button>
+        </div>
+    </div>
+
+    <button id="btn-carrinho" class="carrinho-flutuante" onclick="finalizarPedido()">
+        🛒 Fechar Pedido
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
